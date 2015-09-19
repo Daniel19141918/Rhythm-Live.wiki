@@ -96,7 +96,7 @@ body {
 	<img src="photos/kazuma.png" width="420" height="240" />
 	<td colspan="5" style="text-align: left; vertical-align: top; border: 3px solid purple; padding: 15px;">
 	<p><br>
-	<p><b><a href="kazuma.html" class="text">Kazuma Gushiken (具志堅)</a></b> is the main character of the franchise. </p> 
+	<p><b><a href="kazuma.html" class="text">Kazuma Gushiken (かずま具志堅)</a></b> is the main character of the franchise. </p> 
 	<p> 
 	He's the type of guy who likes to have fun, but that was not the main reason he became an idol in the first place. 
 	He joined the idol group Rhythm in hopes that he could participate in the competition and earn money to help his sick sister and for his school's repairs. 
@@ -110,7 +110,7 @@ body {
 	<img src="photos/waltherangry.png" width="420" height="240" />
 	<td colspan="5" style="text-align: left; vertical-align: top; border: 3px solid purple; padding: 15px;">
 	<p><br>
-	<p><b>Walther Mozart</b> is a first year and is a classmate of Kazuma. Born in Germany, he and his parents moved to Japan in order to manage the family business.</p> 
+	<p><b>Walther Mozart(わるぜもざるつ)</b> is a first year and is a classmate of Kazuma. Born in Germany, he and his parents moved to Japan in order to manage the family business.</p> 
 	<p> Walther is a smart and very talented individual, but is serious at everything he does and doesn't like to be disturbed. However, he does not know how to socialize and prefers to do things all by himself.  
 	He joins Rhythm because he felt it would be a stepping stone in his dream to become a music teacher. But it may take a long time for Walther to get along with his new companions, unless Kazuma turns the tables...
 	<p/>
@@ -122,7 +122,7 @@ body {
 	<img src="photos/mori.png" width="420" height="240" />
 	<td colspan="5" style="text-align: left; vertical-align: top; border: 3px solid purple; padding: 15px;">
 	<p><br>
-	<p><b>Mori Atsushi</b> is Kazuma's childhood friend. He grew up with him
+	<p><b>Mori Atsushi(杜あつし)</b> is Kazuma's childhood friend. He grew up with him
 	with an instinct to act like a brother to him.</p> 
 	<p> Despite his size, Mori is very athletic, and currently takes part in sports activities. He is currently a member of the baseball team.<p/>
 	</td>
@@ -133,7 +133,7 @@ body {
 	<img src="photos/kuro.png" width="420" height="240" />
 	<td colspan="5" style="text-align: left; vertical-align: top; border: 3px solid purple; padding: 15px;">
 	<p><br>
-	<p><b>Kuroko Akihiko</b> is a second year and the current leader of the school idol group Rhythm. He prefers to be called by his nickname "Kuro".</p> 
+	<p><b>Kuroko Akihiko(くろこあきひこ)</b> is a second year and the current leader of the school idol group Rhythm. He prefers to be called by his nickname "Kuro".</p> 
 	<p> Kuro is a nice person, but when it comes to doing any sort of activity, he is strict and demanding. Gifted with a natural talent of dancing, he aims to become a great idol with his fellow members. 
 	However, there's a deeper reason why Kuro still insists to become an idol.
 	<p/>
